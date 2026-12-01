@@ -28,6 +28,7 @@ export default function RootLayout({
             <nav aria-label="Main navigation">
               <Link href="/start-here">Start here</Link>
               <Link href="/books">Books</Link>
+              <Link href="/blog">Blog</Link>
               <Link href="/toolkit">Analyzer Pro</Link>
               <Link href="/about">About</Link>
             </nav>
@@ -51,6 +52,7 @@ export default function RootLayout({
             </div>
             <div className="footer-links">
               <Link href="/books">Books</Link>
+              <Link href="/blog">Blog</Link>
               <Link href="/free-deal-analyzer">Free analyzer</Link>
               <Link href="/privacy">Privacy</Link>
               <Link href="/disclaimer">Disclaimer</Link>

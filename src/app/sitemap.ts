@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
+import { getArticles } from "@/lib/articles";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
+  const pages = [
     "",
     "/books",
     "/start-here",
@@ -9,5 +11,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/disclaimer",
     "/privacy",
     "/toolkit",
+    "/blog",
   ].map((path) => ({ url: `https://rentalcashflowlab.com${path}` }));
+  const posts = getArticles().map((article) => ({
+    url: article.pageUrl,
+    lastModified: article.date,
+  }));
+  return [...pages, ...posts];
 }
